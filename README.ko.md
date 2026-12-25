@@ -24,6 +24,12 @@ NearFar는 저장해 둔 모니터 배치와 원격용 가상 화면 사이를 �
 2. 원격 모드에는 공식 [Virtual Display Driver](https://github.com/VirtualDrivers/Virtual-Display-Driver/releases/tag/26.12.3)가 필요합니다. 없으면 설치 프로그램이 받는 방법을 안내합니다. 드라이버를 설치한 뒤 **다시 확인**을 누르세요.
 3. NearFar를 실행하세요. Python은 필요 없습니다.
 
+받은 파일을 확인하려면 PowerShell에서 아래 명령을 실행하고, 결과를 릴리스 페이지의 SHA-256과 비교하세요.
+
+```powershell
+Get-FileHash .\NearFar-Setup-0.1.7.exe -Algorithm SHA256
+```
+
 NearFar에는 디스플레이 드라이버가 들어 있지 않으며, 드라이버를 설치하거나 바꾸지도 않습니다. 로컬 모드는 드라이버 없이도 쓸 수 있습니다.
 
 ## 사용법
@@ -43,6 +49,10 @@ Parsec을 쓴다면 Host > Resolution을 **Keep Host Resolution**으로 설정�
 - 다른 앱이나 Windows가 모니터를 잠시 다시 켤 수 있습니다. 보안 기능으로 여기지 마세요.
 - 가상 화면은 한 개만 지원합니다.
 - Windows가 저장된 배치를 받아들이지 않으면 오류를 표시하고 이전 배치로 돌아갑니다.
+
+## 개인정보
+
+NearFar에는 계정, 사용 통계 수집, 업데이트 확인 기능이 없으며, 앱 코드는 네트워크로 데이터를 보내지 않습니다. 배치, 설정, 로그는 PC에만 저장됩니다. 드라이버 받기 버튼은 브라우저에서 공식 다운로드 페이지를 엽니다.
 
 ## 문제 해결
 
@@ -65,6 +75,10 @@ python installer/smoke.py --check-ui
 ```
 
 테스트는 가짜 화면 데이터를 사용하며 실제 화면을 전환하지 않습니다. `python main.py`는 실제 앱을 엽니다.
+
+## 기여
+
+[CONTRIBUTING.md](CONTRIBUTING.md)를 참고하세요. 보안 문제는 [SECURITY.md](SECURITY.md)에 적힌 방법으로 비공개로 알려 주세요.
 
 ## 라이선스
 

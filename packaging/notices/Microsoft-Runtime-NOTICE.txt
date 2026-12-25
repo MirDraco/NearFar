@@ -1,0 +1,10 @@
+Microsoft Visual C++ Runtime and Universal C Runtime
+
+The application folder contains unmodified Microsoft runtime files, including
+VCRUNTIME140.dll, VCRUNTIME140_1.dll, ucrtbase.dll and api-ms-win-*.dll.
+
+Copyright (c) Microsoft Corporation. All rights reserved.
+
+These files are not covered by NearFar's MIT License. Microsoft's own license
+terms apply to them.
+https://learn.microsoft.com/en-us/visualstudio/releases/2022/redistribution

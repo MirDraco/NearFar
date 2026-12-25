@@ -16,6 +16,11 @@ class SourcePackageTests(unittest.TestCase):
         self.assertIn("StringStruct('ProductName', 'NearFar')", metadata)
         self.assertIn("StringStruct('OriginalFilename', 'NearFar.exe')", metadata)
 
+    def test_notices_cover_tcl_math_library_and_microsoft_runtime(self):
+        notices = ROOT / 'packaging' / 'notices'
+        self.assertIn('LibTom license', (notices / 'libtommath-LICENSE.txt').read_text(encoding='utf-8'))
+        self.assertIn('VCRUNTIME140.dll', (notices / 'Microsoft-Runtime-NOTICE.txt').read_text(encoding='utf-8'))
+
     def test_packaged_ui_resource_check_does_not_open_display_backend(self):
         import main
         fake = type('BackendModule', (), {'DisplayBackend': lambda: self.fail('no display backend for UI check')})

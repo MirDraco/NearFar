@@ -1,0 +1,66 @@
+name: Bug report / 버그 신고
+description: Report a problem with NearFar. / NearFar의 문제를 알려 주세요.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Write in English or Korean. Report security problems privately from the Security tab.
+        영어나 한국어로 적어 주세요. 보안 문제는 Security 탭에서 비공개로 알려 주세요.
+  - type: input
+    id: nearfar
+    attributes:
+      label: NearFar version / NearFar 버전
+      placeholder: "0.1.7"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version / Windows 버전
+      description: Press Win+R and run winver. / Win+R을 누르고 winver를 실행하세요.
+      placeholder: Windows 11 24H2
+    validations:
+      required: true
+  - type: input
+    id: driver
+    attributes:
+      label: Virtual Display Driver version / 가상 디스플레이 드라이버 버전
+      description: See Device Manager, or write "not installed". / 장치 관리자에서 확인하거나 "없음"이라고 적어 주세요.
+    validations:
+      required: true
+  - type: input
+    id: remote
+    attributes:
+      label: Remote app / 원격 앱
+      placeholder: Parsec
+  - type: textarea
+    id: monitors
+    attributes:
+      label: Monitors / 모니터 구성
+      description: Count, resolution, refresh rate and rotation. / 개수, 해상도, 주사율, 회전을 적어 주세요.
+      placeholder: 1920x1080 144 Hz, 1080x1920 60 Hz (portrait)
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: What happened, and what did you expect? / 어떤 일이 생겼고, 원래 어떻게 되어야 하나요?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce / 재현 방법
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs / 로그
+      description: Select ⋯ > Open logs and paste the relevant lines. Remove personal paths first. / ⋯ > 로그 열기에서 관련 부분을 붙여 넣으세요. 개인 경로는 먼저 지워 주세요.
+      render: text

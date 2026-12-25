@@ -24,6 +24,12 @@ NearFar is a small Windows 11 utility that switches one PC between your saved mo
 2. Remote mode needs the official [Virtual Display Driver](https://github.com/VirtualDrivers/Virtual-Display-Driver/releases/tag/26.12.3). If it is missing, Setup shows how to get it. Install it, then select **Check again**.
 3. Open NearFar. Python is not required.
 
+To check the download, run this in PowerShell and compare the result with the SHA-256 on the release page:
+
+```powershell
+Get-FileHash .\NearFar-Setup-0.1.7.exe -Algorithm SHA256
+```
+
 NearFar does not include, install or change any display driver. Local mode works without it.
 
 ## Use
@@ -43,6 +49,10 @@ With Parsec, setting Host > Resolution to **Keep Host Resolution** is recommende
 - Another app or Windows can briefly turn a monitor back on. Do not treat NearFar as a security boundary.
 - Only one virtual display is supported.
 - If Windows rejects the saved layout, NearFar reports an error and returns to the previous layout.
+
+## Privacy
+
+NearFar has no accounts, analytics or update checks, and its code sends no data over the network. Layouts, settings and logs stay on your PC. The driver button opens the official download page in your browser.
 
 ## Troubleshooting
 
@@ -65,6 +75,10 @@ python installer/smoke.py --check-ui
 ```
 
 The tests use fake display data and do not switch your displays. Running `python main.py` opens the real app.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Report security problems privately as described in [SECURITY.md](SECURITY.md).
 
 ## License
 
