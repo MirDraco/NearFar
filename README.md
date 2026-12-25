@@ -1,4 +1,4 @@
-# <img src="assets/nearfar.svg" width="40" height="40" alt="" align="center"> NearFar
+# <img src="assets/nearfar.svg" width="43" height="43" alt="" align="top"> NearFar
 
 **English** | [한국어](README.ko.md)
 
