@@ -276,6 +276,7 @@ class UITests(unittest.TestCase):
                         self.controller = FakeController()
                         root, self.root = self.root, tk.Tk()
                         self.root.attributes('-alpha', 0)
+                        self.root.maxsize(4000, 4000)  # Simulated scaling must not depend on this PC's screen.
                         try:
                             app = self.make_app()
                             app.language_menu.invoke(language)
@@ -573,6 +574,7 @@ class UITests(unittest.TestCase):
         with patch.object(ui.DisplaySwitchUI, '_window_dpi', return_value=192), \
              patch.object(self.root, 'winfo_screenheight', return_value=1080), \
              patch.object(self.root, 'winfo_screenwidth', return_value=1920):
+            self.root.maxsize(1920, 1080)
             app = self.make_app()
             for language in ('한국어', 'English'):
                 app.language_menu.invoke(language)
