@@ -1,0 +1,7 @@
+NearFar Setup 0.1.7 beta — third-party notices / 제3자 고지
+
+Setup does not include or install a display driver. Remote mode uses the official Virtual Display Driver, which you install separately from https://github.com/VirtualDrivers/Virtual-Display-Driver. NearFar is not affiliated with its publishers.
+
+Inno Setup 6.7.4: Jordan Russell and Martijn Laan, https://jrsoftware.org/, see InnoSetup.txt.
+
+설치 프로그램에는 디스플레이 드라이버가 포함되어 있지 않으며 설치하지도 않습니다. 원격 모드에는 위 주소에서 별도로 설치하는 공식 Virtual Display Driver를 사용합니다. NearFar는 해당 제작자와 제휴 관계가 아닙니다.

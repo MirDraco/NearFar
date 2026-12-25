@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 64 64" role="img" aria-labelledby="title desc">
+  <title id="title">NearFar — app mark</title>
+  <desc id="desc">Two folded initials share a vertical edge. A quiet eucalyptus N gives way to a lit mint F on an ink tile.</desc>
+  <rect x="1.5" y="1.5" width="61" height="61" rx="13.5" fill="#112A29" stroke="#354D49" stroke-width="1"/><path fill="#83ABA0" d="M10 51V16h8l15 19.6V51L18 31.4v14.3Z"/><path fill="#B9F2D6" d="M33 51V16h23l-5.4 8H41v5.6h12.1l-5.3 7.8H41v8.3Z"/>
+</svg>

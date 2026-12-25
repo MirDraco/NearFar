@@ -1,0 +1,2 @@
+# Install into an isolated Windows x64 build environment with working tkinter.
+PyInstaller==6.22.3
