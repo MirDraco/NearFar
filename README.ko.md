@@ -1,4 +1,4 @@
-# NearFar (니어파)
+# <img src="assets/nearfar.svg" width="40" height="40" alt="" align="center"> NearFar (니어파)
 
 [English](README.md) | **한국어**
 
