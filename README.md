@@ -8,7 +8,7 @@ NearFar is a small Windows 11 utility that switches one PC between your saved mo
 
 ![NearFar in local mode](docs/local-en.png)
 
-> **Beta.** The installer is not code-signed, so Windows may show a warning. Switching to remote and back at high refresh rates has been tested in simulation, not yet confirmed on real monitors.
+> **Beta.** The installer is not code-signed, so Windows may show a warning. Returning from remote with the high refresh rate intact has been confirmed on the developer's own setup. Other hardware may behave differently.
 
 ## Features
 
